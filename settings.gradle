@@ -1,0 +1,2 @@
+rootProject.name='DangbeiCleaner'
+include ':app'
